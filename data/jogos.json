@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:12:09.638Z",
+  "generatedAt": "2026-12-30T20:05:32.453Z",
   "timeZone": "America/Sao_Paulo",
   "sources": {
     "guide": {
@@ -119,7 +119,7 @@
     "guidePagesRead": 17,
     "leaguesScanned": 13,
     "guideMatchesRead": 0,
-    "apiMatchesRead": 91,
+    "apiMatchesRead": 97,
     "cazetvBroadcasts": 0,
     "reconciled": 0,
     "guideOnly": 0,
